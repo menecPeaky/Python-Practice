@@ -5,6 +5,8 @@
 # - Otherwise, print "Not a prime number".19
 # - Numbers less than 2 are not prime.
 
+
+# my logic 
 def primenumfinder():
     inputnum=int(input("Enter a number "))
     if(inputnum>=2):
@@ -20,3 +22,21 @@ def primenumfinder():
 def main():
     primenumfinder()
 main()
+
+
+# def primenumfinder():
+#     inputnum=int(input("Enter a number "))
+#     if(inputnum>=2):
+#         flag=True
+#         for i in range(2,inputnum-1):
+#             if(inputnum%i==0):
+#                 flag=False
+#                 break
+#         if(flag):
+#             print("Prime number")
+#         else:
+#             print("Not a prime number")
+
+# def main():
+#     primenumfinder()
+# main()
